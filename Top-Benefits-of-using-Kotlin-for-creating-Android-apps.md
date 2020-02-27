@@ -10,5 +10,5 @@ This is not to mention all the other benefits that derive from code conciseness,
 3. Safer Code
 4. It Comes With a Smarter and Safer Compiler
 5. It's Easier to Maintain
-When you hire Android app developers or [android app development services](https://www.brihaspatitech.com/android-app-development-company/) well versed with Kotlin, you can reap some of its amazing benefits.
+When you [hire android app developer](https://www.brihaspatitech.com/hire-android-developer/) or [android app development services](https://www.brihaspatitech.com/android-app-development-company/) well versed with Kotlin, you can reap some of its amazing benefits.
 
